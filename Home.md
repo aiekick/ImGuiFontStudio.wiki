@@ -1,4 +1,4 @@
-## Font File Formars :
+## Font File Formats :
 
 [TrueType File Format](https://developer.apple.com/fonts/TrueType-Reference-Manual/)
 
