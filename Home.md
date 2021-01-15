@@ -7,3 +7,4 @@
 ## Fonts :
 
 [FiraCode : free monospaced font with programming ligatures](https://github.com/tonsky/FiraCode)
+[weather : icon font](https://github.com/erikflowers/weather-icons)
