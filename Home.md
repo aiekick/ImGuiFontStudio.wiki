@@ -4,7 +4,7 @@
 
 [OpenType File Format](https://docs.microsoft.com/en-us/typography/opentype/spec/)
 
-## Fonts :
+## Icon Fonts :
 
 * [FiraCode : free monospaced font with programming ligatures](https://github.com/tonsky/FiraCode)
-* [weather : icon font](https://github.com/erikflowers/weather-icons)
+* [weather](https://github.com/erikflowers/weather-icons)
